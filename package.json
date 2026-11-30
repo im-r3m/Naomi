@@ -1,0 +1,33 @@
+{
+  "name": "my-queen-scrapbook",
+  "version": "1.0.0",
+  "description": "A little corner of the internet made especially for Naomi, filled with memories, photographs, and a heartfelt apology.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "naomi",
+    "my-queen",
+    "scrapbook",
+    "love",
+    "memories",
+    "photographs",
+    "apology",
+    "relationship",
+    "personal-gift",
+    "romantic"
+  ],
+  "author": "Remen",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
